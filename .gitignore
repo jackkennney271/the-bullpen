@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+
+# SQLite databases
+*.db
+*.db-shm
+*.db-wal
+
+# VS Code settings
+.vscode/
+
+# Streamlit
+.streamlit/
+
+# Logs
+*.log
+
+# macOS
+.DS_Store
